@@ -2807,6 +2807,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2943746931": {
+      "streamer": "CohhCarnage",
+      "url": "https://www.twitch.tv/videos/2943746931",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2943746931_01.mp4",
+          "start": 35.0,
+          "end": 350.0,
+          "score": 15,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
