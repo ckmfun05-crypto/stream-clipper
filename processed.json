@@ -3062,6 +3062,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2945368698": {
+      "streamer": "NickEh30",
+      "url": "https://www.twitch.tv/videos/2945368698",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2945368698_01.mp4",
+          "start": 45.0,
+          "end": 140.0,
+          "score": 7,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
