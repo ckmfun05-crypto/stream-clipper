@@ -3107,6 +3107,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2945328702": {
+      "streamer": "zarbex",
+      "url": "https://www.twitch.tv/videos/2945328702",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2945328702_01.mp4",
+          "start": 485.0,
+          "end": 590.0,
+          "score": 41,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
