@@ -2912,6 +2912,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2944863811": {
+      "streamer": "Ludwig",
+      "url": "https://www.twitch.tv/videos/2944863811",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2944863811_01.mp4",
+          "start": 45.0,
+          "end": 110.0,
+          "score": 46,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
