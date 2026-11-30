@@ -2972,6 +2972,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2945119799": {
+      "streamer": "Loya",
+      "url": "https://www.twitch.tv/videos/2945119799",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2945119799_01.mp4",
+          "start": 595.0,
+          "end": 710.0,
+          "score": 9,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
