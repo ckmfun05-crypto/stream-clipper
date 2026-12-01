@@ -3197,6 +3197,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2945925826": {
+      "streamer": "Tonton",
+      "url": "https://www.twitch.tv/videos/2945925826",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2945925826_01.mp4",
+          "start": 445.0,
+          "end": 2130.0,
+          "score": 6,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
