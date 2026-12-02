@@ -3437,6 +3437,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2947320566": {
+      "streamer": "HasanAbi",
+      "url": "https://www.twitch.tv/videos/2947320566",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2947320566_01.mp4",
+          "start": 405.0,
+          "end": 510.0,
+          "score": 46,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
