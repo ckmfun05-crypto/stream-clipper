@@ -3542,6 +3542,66 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2948176919": {
+      "streamer": "Agraelus",
+      "url": "https://www.twitch.tv/videos/2948176919",
+      "status": "processed",
+      "clips": []
+    },
+    "2947267010": {
+      "streamer": "Agraelus",
+      "url": "https://www.twitch.tv/videos/2947267010",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2946338050": {
+      "streamer": "Agraelus",
+      "url": "https://www.twitch.tv/videos/2946338050",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2945454119": {
+      "streamer": "Agraelus",
+      "url": "https://www.twitch.tv/videos/2945454119",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2944549009": {
+      "streamer": "Agraelus",
+      "url": "https://www.twitch.tv/videos/2944549009",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2948129086": {
+      "streamer": "DjMaRiiO",
+      "url": "https://www.twitch.tv/videos/2948129086",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2946272643": {
+      "streamer": "DjMaRiiO",
+      "url": "https://www.twitch.tv/videos/2946272643",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2945312303": {
+      "streamer": "DjMaRiiO",
+      "url": "https://www.twitch.tv/videos/2945312303",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2943330566": {
+      "streamer": "DjMaRiiO",
+      "url": "https://www.twitch.tv/videos/2943330566",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2948147594": {
+      "streamer": "Insym",
+      "url": "https://www.twitch.tv/videos/2948147594",
+      "status": "no_chat",
+      "clips": []
     }
   }
 }
