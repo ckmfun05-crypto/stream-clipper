@@ -3482,6 +3482,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2946926601": {
+      "streamer": "MontanaBlack88",
+      "url": "https://www.twitch.tv/videos/2946926601",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2946926601_01.mp4",
+          "start": 775.0,
+          "end": 840.0,
+          "score": 29,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
