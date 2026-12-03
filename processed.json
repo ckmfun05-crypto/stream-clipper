@@ -3602,6 +3602,21 @@
       "url": "https://www.twitch.tv/videos/2948147594",
       "status": "no_chat",
       "clips": []
+    },
+    "2948300504": {
+      "streamer": "dragonboba_vt",
+      "url": "https://www.twitch.tv/videos/2948300504",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2948300504_01.mp4",
+          "start": 1745.0,
+          "end": 1820.0,
+          "score": 15,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
