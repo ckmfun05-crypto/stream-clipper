@@ -3797,6 +3797,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2949003383": {
+      "streamer": "vei",
+      "url": "https://www.twitch.tv/videos/2949003383",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2949003383_01.mp4",
+          "start": 645.0,
+          "end": 710.0,
+          "score": 37,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
