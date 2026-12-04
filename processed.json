@@ -3842,6 +3842,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2946239324": {
+      "streamer": "DannyAarons",
+      "url": "https://www.twitch.tv/videos/2946239324",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2946239324_01.mp4",
+          "start": 25.0,
+          "end": 330.0,
+          "score": 41,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
