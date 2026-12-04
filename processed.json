@@ -3812,6 +3812,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2948410991": {
+      "streamer": "DansGaming",
+      "url": "https://www.twitch.tv/videos/2948410991",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2948410991_01.mp4",
+          "start": 1695.0,
+          "end": 1890.0,
+          "score": 7,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
