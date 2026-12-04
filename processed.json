@@ -3767,6 +3767,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2948916715": {
+      "streamer": "VEGETTA777",
+      "url": "https://www.twitch.tv/videos/2948916715",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2948916715_01.mp4",
+          "start": 925.0,
+          "end": 1070.0,
+          "score": 25,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
