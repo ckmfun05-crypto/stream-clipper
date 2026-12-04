@@ -3632,6 +3632,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2948190676": {
+      "streamer": "zackrawrr",
+      "url": "https://www.twitch.tv/videos/2948190676",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2948190676_01.mp4",
+          "start": 5.0,
+          "end": 150.0,
+          "score": 47,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
