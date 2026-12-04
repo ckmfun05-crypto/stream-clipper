@@ -3857,6 +3857,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2949143702": {
+      "streamer": "TheGrefg",
+      "url": "https://www.twitch.tv/videos/2949143702",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2949143702_01.mp4",
+          "start": 495.0,
+          "end": 790.0,
+          "score": 34,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
