@@ -4082,6 +4082,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2945115794": {
+      "streamer": "Develique",
+      "url": "https://www.twitch.tv/videos/2945115794",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2945115794_01.mp4",
+          "start": 865.0,
+          "end": 1370.0,
+          "score": 22,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
