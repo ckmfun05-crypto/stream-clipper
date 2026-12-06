@@ -4193,6 +4193,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2950505168": {
+      "streamer": "SSoHPKC",
+      "url": "https://www.twitch.tv/videos/2950505168",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2950505168_01.mp4",
+          "start": 15.0,
+          "end": 120.0,
+          "score": 24,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
