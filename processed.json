@@ -4208,6 +4208,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2950357263": {
+      "streamer": "hanner",
+      "url": "https://www.twitch.tv/videos/2950357263",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2950357263_01.mp4",
+          "start": 825.0,
+          "end": 1550.0,
+          "score": 34,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
