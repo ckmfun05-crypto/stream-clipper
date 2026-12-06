@@ -4373,6 +4373,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2951190901": {
+      "streamer": "auronplay",
+      "url": "https://www.twitch.tv/videos/2951190901",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2951190901_01.mp4",
+          "start": 345.0,
+          "end": 510.0,
+          "score": 52,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
