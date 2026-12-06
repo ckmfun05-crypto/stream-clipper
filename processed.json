@@ -4328,6 +4328,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2950939609": {
+      "streamer": "DMITRY_BALE",
+      "url": "https://www.twitch.tv/videos/2950939609",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2950939609_01.mp4",
+          "start": 605.0,
+          "end": 1460.0,
+          "score": 7,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
