@@ -4409,6 +4409,21 @@
       "url": "https://www.twitch.tv/videos/2951324547",
       "status": "processed",
       "clips": []
+    },
+    "2945323358": {
+      "streamer": "vei",
+      "url": "https://www.twitch.tv/videos/2945323358",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2945323358_01.mp4",
+          "start": 705.0,
+          "end": 1080.0,
+          "score": 23,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
