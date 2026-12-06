@@ -4424,6 +4424,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2951351396": {
+      "streamer": "Vargskelethor",
+      "url": "https://www.twitch.tv/videos/2951351396",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2951351396_01.mp4",
+          "start": 705.0,
+          "end": 790.0,
+          "score": 47,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
