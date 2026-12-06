@@ -4283,6 +4283,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2950308170": {
+      "streamer": "老皮",
+      "url": "https://www.twitch.tv/videos/2950308170",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2950308170_01.mp4",
+          "start": 485.0,
+          "end": 760.0,
+          "score": 34,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
