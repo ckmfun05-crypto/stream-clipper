@@ -4619,6 +4619,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2952073864": {
+      "streamer": "juansguarnizo",
+      "url": "https://www.twitch.tv/videos/2952073864",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2952073864_01.mp4",
+          "start": 1235.0,
+          "end": 1710.0,
+          "score": 50,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
