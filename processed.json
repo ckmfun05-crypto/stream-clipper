@@ -4649,6 +4649,24 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2952098852": {
+      "streamer": "YoungMulti",
+      "url": "https://www.twitch.tv/videos/2952098852",
+      "status": "processed",
+      "clips": []
+    },
+    "2945373656": {
+      "streamer": "YoungMulti",
+      "url": "https://www.twitch.tv/videos/2945373656",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2941453798": {
+      "streamer": "YoungMulti",
+      "url": "https://www.twitch.tv/videos/2941453798",
+      "status": "no_chat",
+      "clips": []
     }
   }
 }
