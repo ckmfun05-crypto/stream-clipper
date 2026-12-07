@@ -4469,6 +4469,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2947525175": {
+      "streamer": "Bonnie",
+      "url": "https://www.twitch.tv/videos/2947525175",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2947525175_01.mp4",
+          "start": 1605.0,
+          "end": 1750.0,
+          "score": 40,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
