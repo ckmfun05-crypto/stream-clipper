@@ -4757,6 +4757,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2952700036": {
+      "streamer": "fanfan",
+      "url": "https://www.twitch.tv/videos/2952700036",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2952700036_01.mp4",
+          "start": 355.0,
+          "end": 480.0,
+          "score": 14,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
