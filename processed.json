@@ -4892,6 +4892,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2945510375": {
+      "streamer": "Joe_Bartolozzi",
+      "url": "https://www.twitch.tv/videos/2945510375",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2945510375_01.mp4",
+          "start": 525.0,
+          "end": 670.0,
+          "score": 53,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
