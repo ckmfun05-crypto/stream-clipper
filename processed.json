@@ -4772,6 +4772,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2952727999": {
+      "streamer": "stylishnoob4",
+      "url": "https://www.twitch.tv/videos/2952727999",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2952727999_01.mp4",
+          "start": 25.0,
+          "end": 190.0,
+          "score": 46,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
