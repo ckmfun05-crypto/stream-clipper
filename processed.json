@@ -4952,6 +4952,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2953616885": {
+      "streamer": "哈耿",
+      "url": "https://www.twitch.tv/videos/2953616885",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2953616885_01.mp4",
+          "start": 5.0,
+          "end": 210.0,
+          "score": 33,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
