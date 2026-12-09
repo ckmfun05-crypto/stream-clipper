@@ -5072,6 +5072,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2953947308": {
+      "streamer": "Stormfall33",
+      "url": "https://www.twitch.tv/videos/2953947308",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2953947308_01.mp4",
+          "start": 995.0,
+          "end": 1340.0,
+          "score": 21,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
