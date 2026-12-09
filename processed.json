@@ -4982,6 +4982,36 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2953660662": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2953660662",
+      "status": "processed",
+      "clips": []
+    },
+    "2951952110": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2951952110",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2948763674": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2948763674",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2947870432": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2947870432",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2946949709": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2946949709",
+      "status": "no_chat",
+      "clips": []
     }
   }
 }
