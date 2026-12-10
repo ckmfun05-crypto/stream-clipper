@@ -5102,6 +5102,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2954214184": {
+      "streamer": "Tminnzy",
+      "url": "https://www.twitch.tv/videos/2954214184",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2954214184_01.mp4",
+          "start": 355.0,
+          "end": 500.0,
+          "score": 12,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
