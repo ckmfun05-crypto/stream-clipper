@@ -5327,6 +5327,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2954158683": {
+      "streamer": "MasterSnakou",
+      "url": "https://www.twitch.tv/videos/2954158683",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2954158683_01.mp4",
+          "start": 845.0,
+          "end": 1160.0,
+          "score": 15,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
