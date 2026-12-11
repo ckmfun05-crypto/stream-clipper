@@ -5546,6 +5546,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2953104888": {
+      "streamer": "Shylily",
+      "url": "https://www.twitch.tv/videos/2953104888",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2953104888_01.mp4",
+          "start": 505.0,
+          "end": 750.0,
+          "score": 19,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
