@@ -5501,6 +5501,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2954718803": {
+      "streamer": "Gilticus",
+      "url": "https://www.twitch.tv/videos/2954718803",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2954718803_01.mp4",
+          "start": 15.0,
+          "end": 310.0,
+          "score": 8,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
