@@ -5342,6 +5342,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2933956916": {
+      "streamer": "Mrs_Sweetness",
+      "url": "https://www.twitch.tv/videos/2933956916",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2933956916_01.mp4",
+          "start": 995.0,
+          "end": 1320.0,
+          "score": 9,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
