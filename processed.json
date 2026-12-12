@@ -5711,6 +5711,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2952794084": {
+      "streamer": "Juice",
+      "url": "https://www.twitch.tv/videos/2952794084",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2952794084_01.mp4",
+          "start": 965.0,
+          "end": 2080.0,
+          "score": 7,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
