@@ -5591,6 +5591,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2956142352": {
+      "streamer": "Staryuuki",
+      "url": "https://www.twitch.tv/videos/2956142352",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2956142352_01.mp4",
+          "start": 765.0,
+          "end": 810.0,
+          "score": 47,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
