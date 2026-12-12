@@ -5651,6 +5651,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2953595325": {
+      "streamer": "XababTV",
+      "url": "https://www.twitch.tv/videos/2953595325",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2953595325_01.mp4",
+          "start": 195.0,
+          "end": 550.0,
+          "score": 7,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
