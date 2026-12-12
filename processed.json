@@ -5771,6 +5771,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2956814604": {
+      "streamer": "lydiaviolet",
+      "url": "https://www.twitch.tv/videos/2956814604",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2956814604_01.mp4",
+          "start": 395.0,
+          "end": 640.0,
+          "score": 39,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
