@@ -5876,6 +5876,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2957328304": {
+      "streamer": "Maximilian_DOOD",
+      "url": "https://www.twitch.tv/videos/2957328304",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2957328304_01.mp4",
+          "start": 575.0,
+          "end": 790.0,
+          "score": 25,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
