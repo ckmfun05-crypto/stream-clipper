@@ -6020,6 +6020,21 @@
       "url": "https://www.twitch.tv/videos/2944506860",
       "status": "no_chat",
       "clips": []
+    },
+    "2957657143": {
+      "streamer": "Gilticus",
+      "url": "https://www.twitch.tv/videos/2957657143",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2957657143_01.mp4",
+          "start": 5.0,
+          "end": 570.0,
+          "score": 11,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
