@@ -5981,6 +5981,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2957739654": {
+      "streamer": "Carola",
+      "url": "https://www.twitch.tv/videos/2957739654",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2957739654_01.mp4",
+          "start": 485.0,
+          "end": 1580.0,
+          "score": 25,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
