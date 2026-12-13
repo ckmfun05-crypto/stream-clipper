@@ -5846,6 +5846,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2957017758": {
+      "streamer": "LuluLuvely",
+      "url": "https://www.twitch.tv/videos/2957017758",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2957017758_01.mp4",
+          "start": 565.0,
+          "end": 660.0,
+          "score": 9,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
