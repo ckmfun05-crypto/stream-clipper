@@ -6365,6 +6365,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2959500435": {
+      "streamer": "SCHRADIN",
+      "url": "https://www.twitch.tv/videos/2959500435",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2959500435_01.mp4",
+          "start": 385.0,
+          "end": 990.0,
+          "score": 22,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
