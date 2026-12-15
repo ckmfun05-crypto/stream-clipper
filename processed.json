@@ -6230,6 +6230,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2958953428": {
+      "streamer": "Roier",
+      "url": "https://www.twitch.tv/videos/2958953428",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2958953428_01.mp4",
+          "start": 25.0,
+          "end": 810.0,
+          "score": 37,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
