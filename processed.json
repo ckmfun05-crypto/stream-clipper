@@ -6470,6 +6470,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2959283343": {
+      "streamer": "zwebackhd",
+      "url": "https://www.twitch.tv/videos/2959283343",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2959283343_01.mp4",
+          "start": 5.0,
+          "end": 230.0,
+          "score": 31,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
