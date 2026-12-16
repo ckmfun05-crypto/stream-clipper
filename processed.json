@@ -6770,6 +6770,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2955259517": {
+      "streamer": "attachingboy",
+      "url": "https://www.twitch.tv/videos/2955259517",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2955259517_01.mp4",
+          "start": 535.0,
+          "end": 640.0,
+          "score": 27,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
