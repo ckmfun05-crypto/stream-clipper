@@ -6590,6 +6590,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2959176634": {
+      "streamer": "andersonjph",
+      "url": "https://www.twitch.tv/videos/2959176634",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2959176634_01.mp4",
+          "start": 755.0,
+          "end": 1230.0,
+          "score": 20,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
