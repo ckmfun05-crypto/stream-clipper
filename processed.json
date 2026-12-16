@@ -6530,6 +6530,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2956753858": {
+      "streamer": "Vinesauce",
+      "url": "https://www.twitch.tv/videos/2956753858",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2956753858_01.mp4",
+          "start": 45.0,
+          "end": 520.0,
+          "score": 45,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
