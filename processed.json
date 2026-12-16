@@ -6620,6 +6620,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2960225745": {
+      "streamer": "Anaee",
+      "url": "https://www.twitch.tv/videos/2960225745",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2960225745_01.mp4",
+          "start": 575.0,
+          "end": 950.0,
+          "score": 14,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
