@@ -6680,6 +6680,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2957642633": {
+      "streamer": "MenosTrece",
+      "url": "https://www.twitch.tv/videos/2957642633",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2957642633_01.mp4",
+          "start": 35.0,
+          "end": 460.0,
+          "score": 4,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
