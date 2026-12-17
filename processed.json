@@ -7022,6 +7022,21 @@
       "url": "https://www.twitch.tv/videos/2960322395",
       "status": "no_chat",
       "clips": []
+    },
+    "2961264497": {
+      "streamer": "VEGETTA777",
+      "url": "https://www.twitch.tv/videos/2961264497",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2961264497_01.mp4",
+          "start": 45.0,
+          "end": 190.0,
+          "score": 13,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
