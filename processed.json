@@ -6890,6 +6890,21 @@
       "url": "https://www.twitch.tv/videos/2954161140",
       "status": "no_chat",
       "clips": []
+    },
+    "2961048009": {
+      "streamer": "Chloeyummyyy",
+      "url": "https://www.twitch.tv/videos/2961048009",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2961048009_01.mp4",
+          "start": 55.0,
+          "end": 140.0,
+          "score": 7,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
