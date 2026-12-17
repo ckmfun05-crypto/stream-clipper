@@ -6965,6 +6965,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2961117130": {
+      "streamer": "Peter",
+      "url": "https://www.twitch.tv/videos/2961117130",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2961117130_01.mp4",
+          "start": 175.0,
+          "end": 220.0,
+          "score": 12,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
