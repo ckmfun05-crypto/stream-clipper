@@ -6980,6 +6980,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2961140810": {
+      "streamer": "Berticuss",
+      "url": "https://www.twitch.tv/videos/2961140810",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2961140810_01.mp4",
+          "start": 655.0,
+          "end": 1070.0,
+          "score": 24,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
