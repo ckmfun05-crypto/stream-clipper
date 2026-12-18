@@ -7301,6 +7301,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2961390639": {
+      "streamer": "CreamTheRabbit",
+      "url": "https://www.twitch.tv/videos/2961390639",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2961390639_01.mp4",
+          "start": 545.0,
+          "end": 610.0,
+          "score": 6,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
