@@ -7316,6 +7316,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2962274848": {
+      "streamer": "fallenshadow",
+      "url": "https://www.twitch.tv/videos/2962274848",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2962274848_01.mp4",
+          "start": 505.0,
+          "end": 940.0,
+          "score": 43,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
