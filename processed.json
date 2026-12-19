@@ -7493,6 +7493,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2962953937": {
+      "streamer": "Saiiren",
+      "url": "https://www.twitch.tv/videos/2962953937",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2962953937_01.mp4",
+          "start": 585.0,
+          "end": 850.0,
+          "score": 23,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
