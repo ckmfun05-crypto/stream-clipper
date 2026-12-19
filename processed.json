@@ -7433,6 +7433,21 @@
       "url": "https://www.twitch.tv/videos/2962659422",
       "status": "no_chat",
       "clips": []
+    },
+    "2962627350": {
+      "streamer": "QuarterJade",
+      "url": "https://www.twitch.tv/videos/2962627350",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2962627350_01.mp4",
+          "start": 215.0,
+          "end": 940.0,
+          "score": 14,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
