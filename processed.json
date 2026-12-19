@@ -7508,6 +7508,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2963055647": {
+      "streamer": "IlloJuan",
+      "url": "https://www.twitch.tv/videos/2963055647",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2963055647_01.mp4",
+          "start": 605.0,
+          "end": 850.0,
+          "score": 42,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
