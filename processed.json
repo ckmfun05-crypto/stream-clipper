@@ -7640,6 +7640,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2964503833": {
+      "streamer": "Gingy",
+      "url": "https://www.twitch.tv/videos/2964503833",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2964503833_01.mp4",
+          "start": 425.0,
+          "end": 620.0,
+          "score": 16,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
