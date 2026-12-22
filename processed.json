@@ -7697,6 +7697,42 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2965733311": {
+      "streamer": "Michou",
+      "url": "https://www.twitch.tv/videos/2965733311",
+      "status": "processed",
+      "clips": []
+    },
+    "2965687725": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2965687725",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2964765093": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2964765093",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2961977486": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2961977486",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2961070917": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2961070917",
+      "status": "no_chat",
+      "clips": []
+    },
+    "2959323980": {
+      "streamer": "RicFazeres",
+      "url": "https://www.twitch.tv/videos/2959323980",
+      "status": "no_chat",
+      "clips": []
     }
   }
 }
