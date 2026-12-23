@@ -7763,6 +7763,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2966399597": {
+      "streamer": "yourragegaming",
+      "url": "https://www.twitch.tv/videos/2966399597",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2966399597_01.mp4",
+          "start": 15.0,
+          "end": 110.0,
+          "score": 63,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
