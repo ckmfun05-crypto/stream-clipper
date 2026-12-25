@@ -7868,6 +7868,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2968301109": {
+      "streamer": "DarkViperAU",
+      "url": "https://www.twitch.tv/videos/2968301109",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2968301109_01.mp4",
+          "start": 25.0,
+          "end": 420.0,
+          "score": 18,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
