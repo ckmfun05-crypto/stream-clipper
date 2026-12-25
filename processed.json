@@ -7883,6 +7883,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2968488543": {
+      "streamer": "Carola",
+      "url": "https://www.twitch.tv/videos/2968488543",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2968488543_01.mp4",
+          "start": 425.0,
+          "end": 700.0,
+          "score": 17,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
