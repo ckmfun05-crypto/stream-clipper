@@ -8087,6 +8087,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2970254182": {
+      "streamer": "dorozea",
+      "url": "https://www.twitch.tv/videos/2970254182",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2970254182_01.mp4",
+          "start": 905.0,
+          "end": 1670.0,
+          "score": 15,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
