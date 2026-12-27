@@ -8057,6 +8057,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2969663948": {
+      "streamer": "KoiJay",
+      "url": "https://www.twitch.tv/videos/2969663948",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2969663948_01.mp4",
+          "start": 45.0,
+          "end": 520.0,
+          "score": 9,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
