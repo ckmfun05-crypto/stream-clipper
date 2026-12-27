@@ -8102,6 +8102,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2959046232": {
+      "streamer": "acreano",
+      "url": "https://www.twitch.tv/videos/2959046232",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2959046232_01.mp4",
+          "start": 855.0,
+          "end": 930.0,
+          "score": 2,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
