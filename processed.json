@@ -8072,6 +8072,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2969938671": {
+      "streamer": "Ramez05",
+      "url": "https://www.twitch.tv/videos/2969938671",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2969938671_01.mp4",
+          "start": 1895.0,
+          "end": 2280.0,
+          "score": 7,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
