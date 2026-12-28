@@ -8117,6 +8117,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2945384929": {
+      "streamer": "yayahuz",
+      "url": "https://www.twitch.tv/videos/2945384929",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2945384929_01.mp4",
+          "start": 175.0,
+          "end": 320.0,
+          "score": 18,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
