@@ -8132,6 +8132,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2970917008": {
+      "streamer": "catsen",
+      "url": "https://www.twitch.tv/videos/2970917008",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2970917008_01.mp4",
+          "start": 585.0,
+          "end": 920.0,
+          "score": 13,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
