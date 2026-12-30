@@ -8309,6 +8309,21 @@
       "url": "https://www.twitch.tv/videos/2969300942",
       "status": "no_chat",
       "clips": []
+    },
+    "2973363408": {
+      "streamer": "Sabaku_no_Sutoriimaa",
+      "url": "https://www.twitch.tv/videos/2973363408",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2973363408_01.mp4",
+          "start": 1085.0,
+          "end": 1130.0,
+          "score": 18,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
