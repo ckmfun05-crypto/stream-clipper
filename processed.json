@@ -8324,6 +8324,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2973503458": {
+      "streamer": "Emiru",
+      "url": "https://www.twitch.tv/videos/2973503458",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2973503458_01.mp4",
+          "start": 1165.0,
+          "end": 1710.0,
+          "score": 44,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
