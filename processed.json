@@ -8339,6 +8339,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2973828092": {
+      "streamer": "YoThatsEJ",
+      "url": "https://www.twitch.tv/videos/2973828092",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2973828092_01.mp4",
+          "start": 15.0,
+          "end": 210.0,
+          "score": 11,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
