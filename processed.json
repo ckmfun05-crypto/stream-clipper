@@ -8384,6 +8384,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2972881485": {
+      "streamer": "TeaWithMandy",
+      "url": "https://www.twitch.tv/videos/2972881485",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2972881485_01.mp4",
+          "start": 565.0,
+          "end": 840.0,
+          "score": 9,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
