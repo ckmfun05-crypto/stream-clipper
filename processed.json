@@ -8399,6 +8399,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2974875590": {
+      "streamer": "LillyTheChilly",
+      "url": "https://www.twitch.tv/videos/2974875590",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2974875590_01.mp4",
+          "start": 1615.0,
+          "end": 1780.0,
+          "score": 17,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
