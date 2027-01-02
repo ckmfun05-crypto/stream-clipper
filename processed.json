@@ -8429,6 +8429,21 @@
           "youtube_id": ""
         }
       ]
+    },
+    "2975305460": {
+      "streamer": "PENTA",
+      "url": "https://www.twitch.tv/videos/2975305460",
+      "status": "processed",
+      "clips": [
+        {
+          "file": "clips/2975305460_01.mp4",
+          "start": 65.0,
+          "end": 190.0,
+          "score": 26,
+          "uploaded": false,
+          "youtube_id": ""
+        }
+      ]
     }
   }
 }
